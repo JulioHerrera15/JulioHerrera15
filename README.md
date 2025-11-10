@@ -82,14 +82,6 @@ const julio = {
   <img src="https://github-profile-trophy.vercel.app/?username=JulioHerrera15&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies"/>
 </div>
 
-## 🌟 Featured Project
-
-<div align="center">
-  <a href="https://github.com/JulioHerrera15/neon-os">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JulioHerrera15&repo=neon-os&theme=radical&hide_border=true&bg_color=0D1117&title_color=A277FF&icon_color=A277FF&text_color=FFFFFF" alt="neon OS"/>
-  </a>
-</div>
-
 ### 🖥️ neon OS
 > **An innovative Arch Linux-based operating system with custom features and optimizations**
 
